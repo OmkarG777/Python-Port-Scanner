@@ -13,21 +13,22 @@
     <h4>Key Challenges & wins</h4>
     <text>
       <ul>
-        Performance:Fixed slow scanning by implementing Multi-Threading,Increasing speed by 10%.
-        User Experience:Built a Tkinter GUI so non-tech users can also run scans easily.
-        DevOps:Mastered Git/Linux workflow to manage and deploy the code via SSH.
+       <li> Performance:Fixed slow scanning by implementing Multi-Threading,Increasing speed by 10%.</li>
+        <li>User Experience:Built a Tkinter GUI so non-tech users can also run scans easily.</li>
+        <li>DevOps:Mastered Git/Linux workflow to manage and deploy the code via SSH.</li>
       </ul>
     </text>
 <h4>Tech Stack:</h4>
 <ul>
-  Python
-  Socket Programming
-  Threading Tech
-  Linux
-  Version Control
+  <li>Python
+  <li>Socket Programming</li>
+  <li>Threading Tech</li>
+  <li>Linux</li>
+  <li>Version Control</li>
 </ul>
 <h4>How_To_Run:</h4>
-               1) install Python
-               2) run python portscanner.py
-               3) Enter IP and scan.
+    <ul>
+        <li>1) install Python</li>
+            <li>2) run python portscanner.py</li>
+               <li>3) Enter IP and scan.</li>
 </body>
